@@ -1,9 +1,7 @@
 ![delightchefslogo](https://github.com/user-attachments/assets/bba1d51f-8d61-4679-8fda-44d06972ccfc)
 ### **About:**
 
-Delightful Chefs adds villager professions, job sites, and trades for [Farmer's Delight Refabricated](https://www.curseforge.com/minecraft/mc-mods/farmers-delight-refabricated). Trades can be customized through data packs. 
-
-Inspired by [Chefs Delight](https://www.curseforge.com/minecraft/mc-mods/chefs-delight-fabric). 
+Delightful Chefs adds villager professions, job sites, and trades for [Farmer's Delight Refabricated](https://www.curseforge.com/minecraft/mc-mods/farmers-delight-refabricated). Inspired by [Chefs Delight](https://www.curseforge.com/minecraft/mc-mods/chefs-delight-fabric). Trades can be customized through data packs. 
 
 ### **New Professions & Job Sites:**
 
